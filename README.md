@@ -1,29 +1,24 @@
-# Aniket Kumar Singh
+![Aniket Kumar Singh — Defensive Cybersecurity | Security operations, Python and networking](./cover.svg)
 
-I build Python tools for **network monitoring and security operations**. I’m a computer science student at DSATM in Bengaluru, graduating in 2028. I previously interned with the IT department at Hindustan Aeronautics Limited (HAL).
+I build Python tools to help security analysts review alerts and understand suspicious network activity. I study computer science at **DSATM, Bengaluru (2028)** and previously interned with the IT department at **Hindustan Aeronautics Limited**.
 
-**Open to internships** in security operations, network engineering and security automation.  
-[LinkedIn](https://www.linkedin.com/in/anisingh123/) · [Email](mailto:aniketkumarsingh715@gmail.com)
+**Seeking internships in cybersecurity**, especially security operations, threat analysis and automation. I’m also interested in network security.
 
-## Selected work
+[LinkedIn](https://www.linkedin.com/in/anisingh123/)　·　[TryHackMe](https://tryhackme.com/p/aniketkumarsingh715)　·　[Email](mailto:aniketkumarsingh715@gmail.com)
 
-### [AEGIS](https://github.com/ani18cs/Intrusion-Detection-System) · Network intrusion detection
+## Selected projects
 
-I trained a Random Forest on NSL-KDD connection records and built a Streamlit dashboard for reviewing one record or a CSV batch. Each prediction includes a score to help prioritize which connections to investigate.
+| Project | What I worked on | Explore |
+| :--- | :--- | :--- |
+| **[AEGIS](https://github.com/ani18cs/Intrusion-Detection-System)** | Trained a Random Forest on NSL-KDD and built a Streamlit dashboard to review individual connections or CSV batches. | [Training](https://github.com/ani18cs/Intrusion-Detection-System/blob/main/ids_rf.py) · [Dashboard](https://github.com/ani18cs/Intrusion-Detection-System/blob/main/app.py) |
+| **[SentinelSOC](https://github.com/ani18cs/MAS_SentinelSOC)** | Worked on backend architecture and integration in a team of three. The demo uses simulated rules to turn sample logs into events for review. | [Demo worker](https://github.com/ani18cs/MAS_SentinelSOC/blob/main/backend/worker/demo_worker.py) · [API](https://github.com/ani18cs/MAS_SentinelSOC/blob/main/backend/main.py) |
+| **[DEFCON-D](https://github.com/ani18cs/DDoS---Simulation-detection-and-mitigation-platform)** | Built an isolated lab to compare traffic patterns, alerts and rate limiting under normal and high load. | [Lab overview](https://github.com/ani18cs/DDoS---Simulation-detection-and-mitigation-platform#readme) |
+| **[Indic Voice RAG](https://github.com/ani18cs/HAHA-MLIVRAG)** | Co-built voice search for Hindi, Kannada and English. We evaluated retrieval quality and whether the system could recognize unanswerable questions. | [Evaluation](https://github.com/ani18cs/HAHA-MLIVRAG/blob/main/EVALUATION_REPORT.md) |
 
-[Model training and evaluation](https://github.com/ani18cs/Intrusion-Detection-System/blob/main/ids_rf.py) · [Dashboard](https://github.com/ani18cs/Intrusion-Detection-System/blob/main/app.py)
+## Leadership and competitions
 
-### [SentinelSOC](https://github.com/ani18cs/MAS_SentinelSOC) · Security alert triage
+- **Vice President & TPC Head, Oculus Aegis** — I organize hackathons, run technical workshops and helped coordinate a [hands-on CTF workshop](https://www.linkedin.com/feed/update/urn:li:activity:7544733076816453632/).
+- **President, E-Cell DSATM** — I lead a student team that runs ideathons, workshops and pitch events. I also mentor students as they develop their startup ideas.
+- **Selected results** — Third place in fintech at IIT Delhi’s BECon Blueprint with [AI Credit Shield](https://github.com/ani18cs/AI_Credit_Shield) and [second place at Prompt Wars × TechVerse](https://www.linkedin.com/feed/update/urn:li:activity:7505305556530728960/).
 
-On a three-person team, I worked on the architecture, backend and integration. In the local demo, a worker reads sample server logs, assigns severity using simulated rules and stores events for review through a FastAPI service.
-
-[Follow a log through the demo](https://github.com/ani18cs/MAS_SentinelSOC/blob/main/backend/worker/demo_worker.py) · [Events and analytics API](https://github.com/ani18cs/MAS_SentinelSOC/blob/main/backend/main.py)
-
-### [DEFCON-D](https://github.com/ani18cs/DDoS---Simulation-detection-and-mitigation-platform) · Network traffic lab
-
-I built an isolated lab to compare normal and high traffic. Its dashboard tracks request rates, alerts and rate limiting so you can see how the system responds as load changes.
-
-## Applied AI and leadership
-
-- **[Multilingual voice search](https://github.com/ani18cs/HAHA-MLIVRAG)** — I co-built a voice interface for Hindi, Kannada and English. Our [evaluation report](https://github.com/ani18cs/HAHA-MLIVRAG/blob/main/EVALUATION_REPORT.md) examines when retrieved passages support an answer and when the system should decline to answer.
-- **Campus leadership** — I lead E-Cell at DSATM and helped coordinate a [hands-on cybersecurity workshop](https://www.linkedin.com/feed/update/urn:li:activity:7544733076816453632/) with Oculus Aegis.
+I’m currently working through Cisco Networking Academy’s Junior Cybersecurity Analyst career path and preparing for the CCNA.
